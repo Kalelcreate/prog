@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body style="text-align:center; margin-top:100px; font-family:Arial;">
+
+<h2>Ingresa tu nombre</h2>
+
+<input type="text" id="nombre" placeholder="Escribe tu nombre">
+
+<br><br>
+
+<button onclick="saludar()">Saludar</button>
+
+<h1 id="resultado"></h1>
+
+<script>
+function saludar() {
+let nombre = document.getElementById("nombre").value;
+
+if(nombre === "") {
+document.getElementById("resultado").innerText = "Por favor escribe tu nombre";
+} else {
+document.getElementById("resultado").innerText = "Hola " + nombre;
+}
+}
+</script>
+
+</body>
+</html>
